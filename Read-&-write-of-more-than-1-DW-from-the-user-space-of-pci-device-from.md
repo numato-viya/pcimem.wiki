@@ -1,0 +1,1 @@
+Is there any method of reading and writing more than 1 DW from the user-space of PCI device?
